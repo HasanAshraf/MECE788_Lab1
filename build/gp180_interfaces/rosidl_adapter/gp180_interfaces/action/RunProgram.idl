@@ -1,0 +1,47 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from gp180_interfaces/action/RunProgram.action
+// generated code does not contain a copyright notice
+
+
+module gp180_interfaces {
+  module action {
+    @verbatim (language="comment", text=
+      "Run the cell's robot program: a list of named joint poses, visited in order." "\n"
+      "Goal")
+    struct RunProgram_Goal {
+      @verbatim (language="comment", text=
+        "how many times to run the whole program")
+      @default (value=1)
+      uint32 cycles;
+
+      @verbatim (language="comment", text=
+        "0 < s <= 1, fraction of the joint speed limits")
+      @default (value=0.3)
+      double velocity_scaling;
+    };
+    @verbatim (language="comment", text=
+      "Result")
+    struct RunProgram_Result {
+      boolean success;
+
+      uint32 cycles_completed;
+
+      string message;
+    };
+    @verbatim (language="comment", text=
+      "Feedback")
+    struct RunProgram_Feedback {
+      @verbatim (language="comment", text=
+        "1-based")
+      uint32 cycle;
+
+      @verbatim (language="comment", text=
+        "1-based index of the pose being approached")
+      uint32 step;
+
+      uint32 total_steps;
+
+      string pose_name;
+    };
+  };
+};

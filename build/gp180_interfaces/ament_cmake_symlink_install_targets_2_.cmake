@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/hasan/lab_ws/lab1/lab1_ws/build/gp180_interfaces/rosidl_generator_py/gp180_interfaces/gp180_interfaces_s__rosidl_typesupport_c.so" "TARGETS" "gp180_interfaces_s__rosidl_typesupport_c" "DESTINATION" "lib/python3.12/site-packages/gp180_interfaces")

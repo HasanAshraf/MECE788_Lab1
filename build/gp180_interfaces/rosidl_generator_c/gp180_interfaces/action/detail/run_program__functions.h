@@ -1,0 +1,1866 @@
+// generated from rosidl_generator_c/resource/idl__functions.h.em
+// with input from gp180_interfaces:action/RunProgram.idl
+// generated code does not contain a copyright notice
+
+// IWYU pragma: private, include "gp180_interfaces/action/run_program.h"
+
+
+#ifndef GP180_INTERFACES__ACTION__DETAIL__RUN_PROGRAM__FUNCTIONS_H_
+#define GP180_INTERFACES__ACTION__DETAIL__RUN_PROGRAM__FUNCTIONS_H_
+
+#ifdef __cplusplus
+extern "C"
+{
+#endif
+
+#include <stdbool.h>
+#include <stdlib.h>
+
+#include "rosidl_runtime_c/action_type_support_struct.h"
+#include "rosidl_runtime_c/message_type_support_struct.h"
+#include "rosidl_runtime_c/service_type_support_struct.h"
+#include "rosidl_runtime_c/type_description/type_description__struct.h"
+#include "rosidl_runtime_c/type_description/type_source__struct.h"
+#include "rosidl_runtime_c/type_hash.h"
+#include "rosidl_runtime_c/visibility_control.h"
+#include "gp180_interfaces/msg/rosidl_generator_c__visibility_control.h"
+
+#include "gp180_interfaces/action/detail/run_program__struct.h"
+
+/// Retrieve pointer to the hash of the description of this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_type_hash_t *
+gp180_interfaces__action__RunProgram__get_type_hash(
+  const rosidl_action_type_support_t * type_support);
+
+/// Retrieve pointer to the description of this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_runtime_c__type_description__TypeDescription *
+gp180_interfaces__action__RunProgram__get_type_description(
+  const rosidl_action_type_support_t * type_support);
+
+/// Retrieve pointer to the single raw source text that defined this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_runtime_c__type_description__TypeSource *
+gp180_interfaces__action__RunProgram__get_individual_type_description_source(
+  const rosidl_action_type_support_t * type_support);
+
+/// Retrieve pointer to the recursive raw sources that defined the description of this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_runtime_c__type_description__TypeSource__Sequence *
+gp180_interfaces__action__RunProgram__get_type_description_sources(
+  const rosidl_action_type_support_t * type_support);
+
+/// Initialize action/RunProgram message.
+/**
+ * If the init function is called twice for the same message without
+ * calling fini inbetween previously allocated memory will be leaked.
+ * \param[in,out] msg The previously allocated message pointer.
+ * Fields without a default value will not be initialized by this function.
+ * You might want to call memset(msg, 0, sizeof(
+ * gp180_interfaces__action__RunProgram_Goal
+ * )) before or use
+ * gp180_interfaces__action__RunProgram_Goal__create()
+ * to allocate and initialize the message.
+ * \return true if initialization was successful, otherwise false
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_Goal__init(gp180_interfaces__action__RunProgram_Goal * msg);
+
+/// Finalize action/RunProgram message.
+/**
+ * \param[in,out] msg The allocated message pointer.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+void
+gp180_interfaces__action__RunProgram_Goal__fini(gp180_interfaces__action__RunProgram_Goal * msg);
+
+/// Create action/RunProgram message.
+/**
+ * It allocates the memory for the message, sets the memory to zero, and
+ * calls
+ * gp180_interfaces__action__RunProgram_Goal__init().
+ * \return The pointer to the initialized message if successful,
+ * otherwise NULL
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+gp180_interfaces__action__RunProgram_Goal *
+gp180_interfaces__action__RunProgram_Goal__create(void);
+
+/// Destroy action/RunProgram message.
+/**
+ * It calls
+ * gp180_interfaces__action__RunProgram_Goal__fini()
+ * and frees the memory of the message.
+ * \param[in,out] msg The allocated message pointer.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+void
+gp180_interfaces__action__RunProgram_Goal__destroy(gp180_interfaces__action__RunProgram_Goal * msg);
+
+/// Check for action/RunProgram message equality.
+/**
+ * \param[in] lhs The message on the left hand size of the equality operator.
+ * \param[in] rhs The message on the right hand size of the equality operator.
+ * \return true if messages are equal, otherwise false.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_Goal__are_equal(const gp180_interfaces__action__RunProgram_Goal * lhs, const gp180_interfaces__action__RunProgram_Goal * rhs);
+
+/// Copy a action/RunProgram message.
+/**
+ * This functions performs a deep copy, as opposed to the shallow copy that
+ * plain assignment yields.
+ *
+ * \param[in] input The source message pointer.
+ * \param[out] output The target message pointer, which must
+ *   have been initialized before calling this function.
+ * \return true if successful, or false if either pointer is null
+ *   or memory allocation fails.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_Goal__copy(
+  const gp180_interfaces__action__RunProgram_Goal * input,
+  gp180_interfaces__action__RunProgram_Goal * output);
+
+/// Retrieve pointer to the hash of the description of this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_type_hash_t *
+gp180_interfaces__action__RunProgram_Goal__get_type_hash(
+  const rosidl_message_type_support_t * type_support);
+
+/// Retrieve pointer to the description of this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_runtime_c__type_description__TypeDescription *
+gp180_interfaces__action__RunProgram_Goal__get_type_description(
+  const rosidl_message_type_support_t * type_support);
+
+/// Retrieve pointer to the single raw source text that defined this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_runtime_c__type_description__TypeSource *
+gp180_interfaces__action__RunProgram_Goal__get_individual_type_description_source(
+  const rosidl_message_type_support_t * type_support);
+
+/// Retrieve pointer to the recursive raw sources that defined the description of this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_runtime_c__type_description__TypeSource__Sequence *
+gp180_interfaces__action__RunProgram_Goal__get_type_description_sources(
+  const rosidl_message_type_support_t * type_support);
+
+/// Initialize array of action/RunProgram messages.
+/**
+ * It allocates the memory for the number of elements and calls
+ * gp180_interfaces__action__RunProgram_Goal__init()
+ * for each element of the array.
+ * \param[in,out] array The allocated array pointer.
+ * \param[in] size The size / capacity of the array.
+ * \return true if initialization was successful, otherwise false
+ * If the array pointer is valid and the size is zero it is guaranteed
+ # to return true.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_Goal__Sequence__init(gp180_interfaces__action__RunProgram_Goal__Sequence * array, size_t size);
+
+/// Finalize array of action/RunProgram messages.
+/**
+ * It calls
+ * gp180_interfaces__action__RunProgram_Goal__fini()
+ * for each element of the array and frees the memory for the number of
+ * elements.
+ * \param[in,out] array The initialized array pointer.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+void
+gp180_interfaces__action__RunProgram_Goal__Sequence__fini(gp180_interfaces__action__RunProgram_Goal__Sequence * array);
+
+/// Create array of action/RunProgram messages.
+/**
+ * It allocates the memory for the array and calls
+ * gp180_interfaces__action__RunProgram_Goal__Sequence__init().
+ * \param[in] size The size / capacity of the array.
+ * \return The pointer to the initialized array if successful, otherwise NULL
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+gp180_interfaces__action__RunProgram_Goal__Sequence *
+gp180_interfaces__action__RunProgram_Goal__Sequence__create(size_t size);
+
+/// Destroy array of action/RunProgram messages.
+/**
+ * It calls
+ * gp180_interfaces__action__RunProgram_Goal__Sequence__fini()
+ * on the array,
+ * and frees the memory of the array.
+ * \param[in,out] array The initialized array pointer.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+void
+gp180_interfaces__action__RunProgram_Goal__Sequence__destroy(gp180_interfaces__action__RunProgram_Goal__Sequence * array);
+
+/// Check for action/RunProgram message array equality.
+/**
+ * \param[in] lhs The message array on the left hand size of the equality operator.
+ * \param[in] rhs The message array on the right hand size of the equality operator.
+ * \return true if message arrays are equal in size and content, otherwise false.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_Goal__Sequence__are_equal(const gp180_interfaces__action__RunProgram_Goal__Sequence * lhs, const gp180_interfaces__action__RunProgram_Goal__Sequence * rhs);
+
+/// Copy an array of action/RunProgram messages.
+/**
+ * This functions performs a deep copy, as opposed to the shallow copy that
+ * plain assignment yields.
+ *
+ * \param[in] input The source array pointer.
+ * \param[out] output The target array pointer, which must
+ *   have been initialized before calling this function.
+ * \return true if successful, or false if either pointer
+ *   is null or memory allocation fails.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_Goal__Sequence__copy(
+  const gp180_interfaces__action__RunProgram_Goal__Sequence * input,
+  gp180_interfaces__action__RunProgram_Goal__Sequence * output);
+
+/// Initialize action/RunProgram message.
+/**
+ * If the init function is called twice for the same message without
+ * calling fini inbetween previously allocated memory will be leaked.
+ * \param[in,out] msg The previously allocated message pointer.
+ * Fields without a default value will not be initialized by this function.
+ * You might want to call memset(msg, 0, sizeof(
+ * gp180_interfaces__action__RunProgram_Result
+ * )) before or use
+ * gp180_interfaces__action__RunProgram_Result__create()
+ * to allocate and initialize the message.
+ * \return true if initialization was successful, otherwise false
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_Result__init(gp180_interfaces__action__RunProgram_Result * msg);
+
+/// Finalize action/RunProgram message.
+/**
+ * \param[in,out] msg The allocated message pointer.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+void
+gp180_interfaces__action__RunProgram_Result__fini(gp180_interfaces__action__RunProgram_Result * msg);
+
+/// Create action/RunProgram message.
+/**
+ * It allocates the memory for the message, sets the memory to zero, and
+ * calls
+ * gp180_interfaces__action__RunProgram_Result__init().
+ * \return The pointer to the initialized message if successful,
+ * otherwise NULL
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+gp180_interfaces__action__RunProgram_Result *
+gp180_interfaces__action__RunProgram_Result__create(void);
+
+/// Destroy action/RunProgram message.
+/**
+ * It calls
+ * gp180_interfaces__action__RunProgram_Result__fini()
+ * and frees the memory of the message.
+ * \param[in,out] msg The allocated message pointer.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+void
+gp180_interfaces__action__RunProgram_Result__destroy(gp180_interfaces__action__RunProgram_Result * msg);
+
+/// Check for action/RunProgram message equality.
+/**
+ * \param[in] lhs The message on the left hand size of the equality operator.
+ * \param[in] rhs The message on the right hand size of the equality operator.
+ * \return true if messages are equal, otherwise false.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_Result__are_equal(const gp180_interfaces__action__RunProgram_Result * lhs, const gp180_interfaces__action__RunProgram_Result * rhs);
+
+/// Copy a action/RunProgram message.
+/**
+ * This functions performs a deep copy, as opposed to the shallow copy that
+ * plain assignment yields.
+ *
+ * \param[in] input The source message pointer.
+ * \param[out] output The target message pointer, which must
+ *   have been initialized before calling this function.
+ * \return true if successful, or false if either pointer is null
+ *   or memory allocation fails.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_Result__copy(
+  const gp180_interfaces__action__RunProgram_Result * input,
+  gp180_interfaces__action__RunProgram_Result * output);
+
+/// Retrieve pointer to the hash of the description of this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_type_hash_t *
+gp180_interfaces__action__RunProgram_Result__get_type_hash(
+  const rosidl_message_type_support_t * type_support);
+
+/// Retrieve pointer to the description of this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_runtime_c__type_description__TypeDescription *
+gp180_interfaces__action__RunProgram_Result__get_type_description(
+  const rosidl_message_type_support_t * type_support);
+
+/// Retrieve pointer to the single raw source text that defined this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_runtime_c__type_description__TypeSource *
+gp180_interfaces__action__RunProgram_Result__get_individual_type_description_source(
+  const rosidl_message_type_support_t * type_support);
+
+/// Retrieve pointer to the recursive raw sources that defined the description of this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_runtime_c__type_description__TypeSource__Sequence *
+gp180_interfaces__action__RunProgram_Result__get_type_description_sources(
+  const rosidl_message_type_support_t * type_support);
+
+/// Initialize array of action/RunProgram messages.
+/**
+ * It allocates the memory for the number of elements and calls
+ * gp180_interfaces__action__RunProgram_Result__init()
+ * for each element of the array.
+ * \param[in,out] array The allocated array pointer.
+ * \param[in] size The size / capacity of the array.
+ * \return true if initialization was successful, otherwise false
+ * If the array pointer is valid and the size is zero it is guaranteed
+ # to return true.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_Result__Sequence__init(gp180_interfaces__action__RunProgram_Result__Sequence * array, size_t size);
+
+/// Finalize array of action/RunProgram messages.
+/**
+ * It calls
+ * gp180_interfaces__action__RunProgram_Result__fini()
+ * for each element of the array and frees the memory for the number of
+ * elements.
+ * \param[in,out] array The initialized array pointer.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+void
+gp180_interfaces__action__RunProgram_Result__Sequence__fini(gp180_interfaces__action__RunProgram_Result__Sequence * array);
+
+/// Create array of action/RunProgram messages.
+/**
+ * It allocates the memory for the array and calls
+ * gp180_interfaces__action__RunProgram_Result__Sequence__init().
+ * \param[in] size The size / capacity of the array.
+ * \return The pointer to the initialized array if successful, otherwise NULL
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+gp180_interfaces__action__RunProgram_Result__Sequence *
+gp180_interfaces__action__RunProgram_Result__Sequence__create(size_t size);
+
+/// Destroy array of action/RunProgram messages.
+/**
+ * It calls
+ * gp180_interfaces__action__RunProgram_Result__Sequence__fini()
+ * on the array,
+ * and frees the memory of the array.
+ * \param[in,out] array The initialized array pointer.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+void
+gp180_interfaces__action__RunProgram_Result__Sequence__destroy(gp180_interfaces__action__RunProgram_Result__Sequence * array);
+
+/// Check for action/RunProgram message array equality.
+/**
+ * \param[in] lhs The message array on the left hand size of the equality operator.
+ * \param[in] rhs The message array on the right hand size of the equality operator.
+ * \return true if message arrays are equal in size and content, otherwise false.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_Result__Sequence__are_equal(const gp180_interfaces__action__RunProgram_Result__Sequence * lhs, const gp180_interfaces__action__RunProgram_Result__Sequence * rhs);
+
+/// Copy an array of action/RunProgram messages.
+/**
+ * This functions performs a deep copy, as opposed to the shallow copy that
+ * plain assignment yields.
+ *
+ * \param[in] input The source array pointer.
+ * \param[out] output The target array pointer, which must
+ *   have been initialized before calling this function.
+ * \return true if successful, or false if either pointer
+ *   is null or memory allocation fails.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_Result__Sequence__copy(
+  const gp180_interfaces__action__RunProgram_Result__Sequence * input,
+  gp180_interfaces__action__RunProgram_Result__Sequence * output);
+
+/// Initialize action/RunProgram message.
+/**
+ * If the init function is called twice for the same message without
+ * calling fini inbetween previously allocated memory will be leaked.
+ * \param[in,out] msg The previously allocated message pointer.
+ * Fields without a default value will not be initialized by this function.
+ * You might want to call memset(msg, 0, sizeof(
+ * gp180_interfaces__action__RunProgram_Feedback
+ * )) before or use
+ * gp180_interfaces__action__RunProgram_Feedback__create()
+ * to allocate and initialize the message.
+ * \return true if initialization was successful, otherwise false
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_Feedback__init(gp180_interfaces__action__RunProgram_Feedback * msg);
+
+/// Finalize action/RunProgram message.
+/**
+ * \param[in,out] msg The allocated message pointer.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+void
+gp180_interfaces__action__RunProgram_Feedback__fini(gp180_interfaces__action__RunProgram_Feedback * msg);
+
+/// Create action/RunProgram message.
+/**
+ * It allocates the memory for the message, sets the memory to zero, and
+ * calls
+ * gp180_interfaces__action__RunProgram_Feedback__init().
+ * \return The pointer to the initialized message if successful,
+ * otherwise NULL
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+gp180_interfaces__action__RunProgram_Feedback *
+gp180_interfaces__action__RunProgram_Feedback__create(void);
+
+/// Destroy action/RunProgram message.
+/**
+ * It calls
+ * gp180_interfaces__action__RunProgram_Feedback__fini()
+ * and frees the memory of the message.
+ * \param[in,out] msg The allocated message pointer.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+void
+gp180_interfaces__action__RunProgram_Feedback__destroy(gp180_interfaces__action__RunProgram_Feedback * msg);
+
+/// Check for action/RunProgram message equality.
+/**
+ * \param[in] lhs The message on the left hand size of the equality operator.
+ * \param[in] rhs The message on the right hand size of the equality operator.
+ * \return true if messages are equal, otherwise false.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_Feedback__are_equal(const gp180_interfaces__action__RunProgram_Feedback * lhs, const gp180_interfaces__action__RunProgram_Feedback * rhs);
+
+/// Copy a action/RunProgram message.
+/**
+ * This functions performs a deep copy, as opposed to the shallow copy that
+ * plain assignment yields.
+ *
+ * \param[in] input The source message pointer.
+ * \param[out] output The target message pointer, which must
+ *   have been initialized before calling this function.
+ * \return true if successful, or false if either pointer is null
+ *   or memory allocation fails.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_Feedback__copy(
+  const gp180_interfaces__action__RunProgram_Feedback * input,
+  gp180_interfaces__action__RunProgram_Feedback * output);
+
+/// Retrieve pointer to the hash of the description of this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_type_hash_t *
+gp180_interfaces__action__RunProgram_Feedback__get_type_hash(
+  const rosidl_message_type_support_t * type_support);
+
+/// Retrieve pointer to the description of this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_runtime_c__type_description__TypeDescription *
+gp180_interfaces__action__RunProgram_Feedback__get_type_description(
+  const rosidl_message_type_support_t * type_support);
+
+/// Retrieve pointer to the single raw source text that defined this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_runtime_c__type_description__TypeSource *
+gp180_interfaces__action__RunProgram_Feedback__get_individual_type_description_source(
+  const rosidl_message_type_support_t * type_support);
+
+/// Retrieve pointer to the recursive raw sources that defined the description of this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_runtime_c__type_description__TypeSource__Sequence *
+gp180_interfaces__action__RunProgram_Feedback__get_type_description_sources(
+  const rosidl_message_type_support_t * type_support);
+
+/// Initialize array of action/RunProgram messages.
+/**
+ * It allocates the memory for the number of elements and calls
+ * gp180_interfaces__action__RunProgram_Feedback__init()
+ * for each element of the array.
+ * \param[in,out] array The allocated array pointer.
+ * \param[in] size The size / capacity of the array.
+ * \return true if initialization was successful, otherwise false
+ * If the array pointer is valid and the size is zero it is guaranteed
+ # to return true.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_Feedback__Sequence__init(gp180_interfaces__action__RunProgram_Feedback__Sequence * array, size_t size);
+
+/// Finalize array of action/RunProgram messages.
+/**
+ * It calls
+ * gp180_interfaces__action__RunProgram_Feedback__fini()
+ * for each element of the array and frees the memory for the number of
+ * elements.
+ * \param[in,out] array The initialized array pointer.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+void
+gp180_interfaces__action__RunProgram_Feedback__Sequence__fini(gp180_interfaces__action__RunProgram_Feedback__Sequence * array);
+
+/// Create array of action/RunProgram messages.
+/**
+ * It allocates the memory for the array and calls
+ * gp180_interfaces__action__RunProgram_Feedback__Sequence__init().
+ * \param[in] size The size / capacity of the array.
+ * \return The pointer to the initialized array if successful, otherwise NULL
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+gp180_interfaces__action__RunProgram_Feedback__Sequence *
+gp180_interfaces__action__RunProgram_Feedback__Sequence__create(size_t size);
+
+/// Destroy array of action/RunProgram messages.
+/**
+ * It calls
+ * gp180_interfaces__action__RunProgram_Feedback__Sequence__fini()
+ * on the array,
+ * and frees the memory of the array.
+ * \param[in,out] array The initialized array pointer.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+void
+gp180_interfaces__action__RunProgram_Feedback__Sequence__destroy(gp180_interfaces__action__RunProgram_Feedback__Sequence * array);
+
+/// Check for action/RunProgram message array equality.
+/**
+ * \param[in] lhs The message array on the left hand size of the equality operator.
+ * \param[in] rhs The message array on the right hand size of the equality operator.
+ * \return true if message arrays are equal in size and content, otherwise false.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_Feedback__Sequence__are_equal(const gp180_interfaces__action__RunProgram_Feedback__Sequence * lhs, const gp180_interfaces__action__RunProgram_Feedback__Sequence * rhs);
+
+/// Copy an array of action/RunProgram messages.
+/**
+ * This functions performs a deep copy, as opposed to the shallow copy that
+ * plain assignment yields.
+ *
+ * \param[in] input The source array pointer.
+ * \param[out] output The target array pointer, which must
+ *   have been initialized before calling this function.
+ * \return true if successful, or false if either pointer
+ *   is null or memory allocation fails.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_Feedback__Sequence__copy(
+  const gp180_interfaces__action__RunProgram_Feedback__Sequence * input,
+  gp180_interfaces__action__RunProgram_Feedback__Sequence * output);
+
+/// Retrieve pointer to the hash of the description of this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_type_hash_t *
+gp180_interfaces__action__RunProgram_SendGoal__get_type_hash(
+  const rosidl_service_type_support_t * type_support);
+
+/// Retrieve pointer to the description of this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_runtime_c__type_description__TypeDescription *
+gp180_interfaces__action__RunProgram_SendGoal__get_type_description(
+  const rosidl_service_type_support_t * type_support);
+
+/// Retrieve pointer to the single raw source text that defined this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_runtime_c__type_description__TypeSource *
+gp180_interfaces__action__RunProgram_SendGoal__get_individual_type_description_source(
+  const rosidl_service_type_support_t * type_support);
+
+/// Retrieve pointer to the recursive raw sources that defined the description of this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_runtime_c__type_description__TypeSource__Sequence *
+gp180_interfaces__action__RunProgram_SendGoal__get_type_description_sources(
+  const rosidl_service_type_support_t * type_support);
+
+/// Initialize action/RunProgram message.
+/**
+ * If the init function is called twice for the same message without
+ * calling fini inbetween previously allocated memory will be leaked.
+ * \param[in,out] msg The previously allocated message pointer.
+ * Fields without a default value will not be initialized by this function.
+ * You might want to call memset(msg, 0, sizeof(
+ * gp180_interfaces__action__RunProgram_SendGoal_Request
+ * )) before or use
+ * gp180_interfaces__action__RunProgram_SendGoal_Request__create()
+ * to allocate and initialize the message.
+ * \return true if initialization was successful, otherwise false
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_SendGoal_Request__init(gp180_interfaces__action__RunProgram_SendGoal_Request * msg);
+
+/// Finalize action/RunProgram message.
+/**
+ * \param[in,out] msg The allocated message pointer.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+void
+gp180_interfaces__action__RunProgram_SendGoal_Request__fini(gp180_interfaces__action__RunProgram_SendGoal_Request * msg);
+
+/// Create action/RunProgram message.
+/**
+ * It allocates the memory for the message, sets the memory to zero, and
+ * calls
+ * gp180_interfaces__action__RunProgram_SendGoal_Request__init().
+ * \return The pointer to the initialized message if successful,
+ * otherwise NULL
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+gp180_interfaces__action__RunProgram_SendGoal_Request *
+gp180_interfaces__action__RunProgram_SendGoal_Request__create(void);
+
+/// Destroy action/RunProgram message.
+/**
+ * It calls
+ * gp180_interfaces__action__RunProgram_SendGoal_Request__fini()
+ * and frees the memory of the message.
+ * \param[in,out] msg The allocated message pointer.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+void
+gp180_interfaces__action__RunProgram_SendGoal_Request__destroy(gp180_interfaces__action__RunProgram_SendGoal_Request * msg);
+
+/// Check for action/RunProgram message equality.
+/**
+ * \param[in] lhs The message on the left hand size of the equality operator.
+ * \param[in] rhs The message on the right hand size of the equality operator.
+ * \return true if messages are equal, otherwise false.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_SendGoal_Request__are_equal(const gp180_interfaces__action__RunProgram_SendGoal_Request * lhs, const gp180_interfaces__action__RunProgram_SendGoal_Request * rhs);
+
+/// Copy a action/RunProgram message.
+/**
+ * This functions performs a deep copy, as opposed to the shallow copy that
+ * plain assignment yields.
+ *
+ * \param[in] input The source message pointer.
+ * \param[out] output The target message pointer, which must
+ *   have been initialized before calling this function.
+ * \return true if successful, or false if either pointer is null
+ *   or memory allocation fails.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_SendGoal_Request__copy(
+  const gp180_interfaces__action__RunProgram_SendGoal_Request * input,
+  gp180_interfaces__action__RunProgram_SendGoal_Request * output);
+
+/// Retrieve pointer to the hash of the description of this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_type_hash_t *
+gp180_interfaces__action__RunProgram_SendGoal_Request__get_type_hash(
+  const rosidl_message_type_support_t * type_support);
+
+/// Retrieve pointer to the description of this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_runtime_c__type_description__TypeDescription *
+gp180_interfaces__action__RunProgram_SendGoal_Request__get_type_description(
+  const rosidl_message_type_support_t * type_support);
+
+/// Retrieve pointer to the single raw source text that defined this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_runtime_c__type_description__TypeSource *
+gp180_interfaces__action__RunProgram_SendGoal_Request__get_individual_type_description_source(
+  const rosidl_message_type_support_t * type_support);
+
+/// Retrieve pointer to the recursive raw sources that defined the description of this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_runtime_c__type_description__TypeSource__Sequence *
+gp180_interfaces__action__RunProgram_SendGoal_Request__get_type_description_sources(
+  const rosidl_message_type_support_t * type_support);
+
+/// Initialize array of action/RunProgram messages.
+/**
+ * It allocates the memory for the number of elements and calls
+ * gp180_interfaces__action__RunProgram_SendGoal_Request__init()
+ * for each element of the array.
+ * \param[in,out] array The allocated array pointer.
+ * \param[in] size The size / capacity of the array.
+ * \return true if initialization was successful, otherwise false
+ * If the array pointer is valid and the size is zero it is guaranteed
+ # to return true.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_SendGoal_Request__Sequence__init(gp180_interfaces__action__RunProgram_SendGoal_Request__Sequence * array, size_t size);
+
+/// Finalize array of action/RunProgram messages.
+/**
+ * It calls
+ * gp180_interfaces__action__RunProgram_SendGoal_Request__fini()
+ * for each element of the array and frees the memory for the number of
+ * elements.
+ * \param[in,out] array The initialized array pointer.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+void
+gp180_interfaces__action__RunProgram_SendGoal_Request__Sequence__fini(gp180_interfaces__action__RunProgram_SendGoal_Request__Sequence * array);
+
+/// Create array of action/RunProgram messages.
+/**
+ * It allocates the memory for the array and calls
+ * gp180_interfaces__action__RunProgram_SendGoal_Request__Sequence__init().
+ * \param[in] size The size / capacity of the array.
+ * \return The pointer to the initialized array if successful, otherwise NULL
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+gp180_interfaces__action__RunProgram_SendGoal_Request__Sequence *
+gp180_interfaces__action__RunProgram_SendGoal_Request__Sequence__create(size_t size);
+
+/// Destroy array of action/RunProgram messages.
+/**
+ * It calls
+ * gp180_interfaces__action__RunProgram_SendGoal_Request__Sequence__fini()
+ * on the array,
+ * and frees the memory of the array.
+ * \param[in,out] array The initialized array pointer.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+void
+gp180_interfaces__action__RunProgram_SendGoal_Request__Sequence__destroy(gp180_interfaces__action__RunProgram_SendGoal_Request__Sequence * array);
+
+/// Check for action/RunProgram message array equality.
+/**
+ * \param[in] lhs The message array on the left hand size of the equality operator.
+ * \param[in] rhs The message array on the right hand size of the equality operator.
+ * \return true if message arrays are equal in size and content, otherwise false.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_SendGoal_Request__Sequence__are_equal(const gp180_interfaces__action__RunProgram_SendGoal_Request__Sequence * lhs, const gp180_interfaces__action__RunProgram_SendGoal_Request__Sequence * rhs);
+
+/// Copy an array of action/RunProgram messages.
+/**
+ * This functions performs a deep copy, as opposed to the shallow copy that
+ * plain assignment yields.
+ *
+ * \param[in] input The source array pointer.
+ * \param[out] output The target array pointer, which must
+ *   have been initialized before calling this function.
+ * \return true if successful, or false if either pointer
+ *   is null or memory allocation fails.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_SendGoal_Request__Sequence__copy(
+  const gp180_interfaces__action__RunProgram_SendGoal_Request__Sequence * input,
+  gp180_interfaces__action__RunProgram_SendGoal_Request__Sequence * output);
+
+/// Initialize action/RunProgram message.
+/**
+ * If the init function is called twice for the same message without
+ * calling fini inbetween previously allocated memory will be leaked.
+ * \param[in,out] msg The previously allocated message pointer.
+ * Fields without a default value will not be initialized by this function.
+ * You might want to call memset(msg, 0, sizeof(
+ * gp180_interfaces__action__RunProgram_SendGoal_Response
+ * )) before or use
+ * gp180_interfaces__action__RunProgram_SendGoal_Response__create()
+ * to allocate and initialize the message.
+ * \return true if initialization was successful, otherwise false
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_SendGoal_Response__init(gp180_interfaces__action__RunProgram_SendGoal_Response * msg);
+
+/// Finalize action/RunProgram message.
+/**
+ * \param[in,out] msg The allocated message pointer.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+void
+gp180_interfaces__action__RunProgram_SendGoal_Response__fini(gp180_interfaces__action__RunProgram_SendGoal_Response * msg);
+
+/// Create action/RunProgram message.
+/**
+ * It allocates the memory for the message, sets the memory to zero, and
+ * calls
+ * gp180_interfaces__action__RunProgram_SendGoal_Response__init().
+ * \return The pointer to the initialized message if successful,
+ * otherwise NULL
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+gp180_interfaces__action__RunProgram_SendGoal_Response *
+gp180_interfaces__action__RunProgram_SendGoal_Response__create(void);
+
+/// Destroy action/RunProgram message.
+/**
+ * It calls
+ * gp180_interfaces__action__RunProgram_SendGoal_Response__fini()
+ * and frees the memory of the message.
+ * \param[in,out] msg The allocated message pointer.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+void
+gp180_interfaces__action__RunProgram_SendGoal_Response__destroy(gp180_interfaces__action__RunProgram_SendGoal_Response * msg);
+
+/// Check for action/RunProgram message equality.
+/**
+ * \param[in] lhs The message on the left hand size of the equality operator.
+ * \param[in] rhs The message on the right hand size of the equality operator.
+ * \return true if messages are equal, otherwise false.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_SendGoal_Response__are_equal(const gp180_interfaces__action__RunProgram_SendGoal_Response * lhs, const gp180_interfaces__action__RunProgram_SendGoal_Response * rhs);
+
+/// Copy a action/RunProgram message.
+/**
+ * This functions performs a deep copy, as opposed to the shallow copy that
+ * plain assignment yields.
+ *
+ * \param[in] input The source message pointer.
+ * \param[out] output The target message pointer, which must
+ *   have been initialized before calling this function.
+ * \return true if successful, or false if either pointer is null
+ *   or memory allocation fails.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_SendGoal_Response__copy(
+  const gp180_interfaces__action__RunProgram_SendGoal_Response * input,
+  gp180_interfaces__action__RunProgram_SendGoal_Response * output);
+
+/// Retrieve pointer to the hash of the description of this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_type_hash_t *
+gp180_interfaces__action__RunProgram_SendGoal_Response__get_type_hash(
+  const rosidl_message_type_support_t * type_support);
+
+/// Retrieve pointer to the description of this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_runtime_c__type_description__TypeDescription *
+gp180_interfaces__action__RunProgram_SendGoal_Response__get_type_description(
+  const rosidl_message_type_support_t * type_support);
+
+/// Retrieve pointer to the single raw source text that defined this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_runtime_c__type_description__TypeSource *
+gp180_interfaces__action__RunProgram_SendGoal_Response__get_individual_type_description_source(
+  const rosidl_message_type_support_t * type_support);
+
+/// Retrieve pointer to the recursive raw sources that defined the description of this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_runtime_c__type_description__TypeSource__Sequence *
+gp180_interfaces__action__RunProgram_SendGoal_Response__get_type_description_sources(
+  const rosidl_message_type_support_t * type_support);
+
+/// Initialize array of action/RunProgram messages.
+/**
+ * It allocates the memory for the number of elements and calls
+ * gp180_interfaces__action__RunProgram_SendGoal_Response__init()
+ * for each element of the array.
+ * \param[in,out] array The allocated array pointer.
+ * \param[in] size The size / capacity of the array.
+ * \return true if initialization was successful, otherwise false
+ * If the array pointer is valid and the size is zero it is guaranteed
+ # to return true.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_SendGoal_Response__Sequence__init(gp180_interfaces__action__RunProgram_SendGoal_Response__Sequence * array, size_t size);
+
+/// Finalize array of action/RunProgram messages.
+/**
+ * It calls
+ * gp180_interfaces__action__RunProgram_SendGoal_Response__fini()
+ * for each element of the array and frees the memory for the number of
+ * elements.
+ * \param[in,out] array The initialized array pointer.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+void
+gp180_interfaces__action__RunProgram_SendGoal_Response__Sequence__fini(gp180_interfaces__action__RunProgram_SendGoal_Response__Sequence * array);
+
+/// Create array of action/RunProgram messages.
+/**
+ * It allocates the memory for the array and calls
+ * gp180_interfaces__action__RunProgram_SendGoal_Response__Sequence__init().
+ * \param[in] size The size / capacity of the array.
+ * \return The pointer to the initialized array if successful, otherwise NULL
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+gp180_interfaces__action__RunProgram_SendGoal_Response__Sequence *
+gp180_interfaces__action__RunProgram_SendGoal_Response__Sequence__create(size_t size);
+
+/// Destroy array of action/RunProgram messages.
+/**
+ * It calls
+ * gp180_interfaces__action__RunProgram_SendGoal_Response__Sequence__fini()
+ * on the array,
+ * and frees the memory of the array.
+ * \param[in,out] array The initialized array pointer.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+void
+gp180_interfaces__action__RunProgram_SendGoal_Response__Sequence__destroy(gp180_interfaces__action__RunProgram_SendGoal_Response__Sequence * array);
+
+/// Check for action/RunProgram message array equality.
+/**
+ * \param[in] lhs The message array on the left hand size of the equality operator.
+ * \param[in] rhs The message array on the right hand size of the equality operator.
+ * \return true if message arrays are equal in size and content, otherwise false.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_SendGoal_Response__Sequence__are_equal(const gp180_interfaces__action__RunProgram_SendGoal_Response__Sequence * lhs, const gp180_interfaces__action__RunProgram_SendGoal_Response__Sequence * rhs);
+
+/// Copy an array of action/RunProgram messages.
+/**
+ * This functions performs a deep copy, as opposed to the shallow copy that
+ * plain assignment yields.
+ *
+ * \param[in] input The source array pointer.
+ * \param[out] output The target array pointer, which must
+ *   have been initialized before calling this function.
+ * \return true if successful, or false if either pointer
+ *   is null or memory allocation fails.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_SendGoal_Response__Sequence__copy(
+  const gp180_interfaces__action__RunProgram_SendGoal_Response__Sequence * input,
+  gp180_interfaces__action__RunProgram_SendGoal_Response__Sequence * output);
+
+/// Initialize action/RunProgram message.
+/**
+ * If the init function is called twice for the same message without
+ * calling fini inbetween previously allocated memory will be leaked.
+ * \param[in,out] msg The previously allocated message pointer.
+ * Fields without a default value will not be initialized by this function.
+ * You might want to call memset(msg, 0, sizeof(
+ * gp180_interfaces__action__RunProgram_SendGoal_Event
+ * )) before or use
+ * gp180_interfaces__action__RunProgram_SendGoal_Event__create()
+ * to allocate and initialize the message.
+ * \return true if initialization was successful, otherwise false
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_SendGoal_Event__init(gp180_interfaces__action__RunProgram_SendGoal_Event * msg);
+
+/// Finalize action/RunProgram message.
+/**
+ * \param[in,out] msg The allocated message pointer.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+void
+gp180_interfaces__action__RunProgram_SendGoal_Event__fini(gp180_interfaces__action__RunProgram_SendGoal_Event * msg);
+
+/// Create action/RunProgram message.
+/**
+ * It allocates the memory for the message, sets the memory to zero, and
+ * calls
+ * gp180_interfaces__action__RunProgram_SendGoal_Event__init().
+ * \return The pointer to the initialized message if successful,
+ * otherwise NULL
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+gp180_interfaces__action__RunProgram_SendGoal_Event *
+gp180_interfaces__action__RunProgram_SendGoal_Event__create(void);
+
+/// Destroy action/RunProgram message.
+/**
+ * It calls
+ * gp180_interfaces__action__RunProgram_SendGoal_Event__fini()
+ * and frees the memory of the message.
+ * \param[in,out] msg The allocated message pointer.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+void
+gp180_interfaces__action__RunProgram_SendGoal_Event__destroy(gp180_interfaces__action__RunProgram_SendGoal_Event * msg);
+
+/// Check for action/RunProgram message equality.
+/**
+ * \param[in] lhs The message on the left hand size of the equality operator.
+ * \param[in] rhs The message on the right hand size of the equality operator.
+ * \return true if messages are equal, otherwise false.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_SendGoal_Event__are_equal(const gp180_interfaces__action__RunProgram_SendGoal_Event * lhs, const gp180_interfaces__action__RunProgram_SendGoal_Event * rhs);
+
+/// Copy a action/RunProgram message.
+/**
+ * This functions performs a deep copy, as opposed to the shallow copy that
+ * plain assignment yields.
+ *
+ * \param[in] input The source message pointer.
+ * \param[out] output The target message pointer, which must
+ *   have been initialized before calling this function.
+ * \return true if successful, or false if either pointer is null
+ *   or memory allocation fails.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_SendGoal_Event__copy(
+  const gp180_interfaces__action__RunProgram_SendGoal_Event * input,
+  gp180_interfaces__action__RunProgram_SendGoal_Event * output);
+
+/// Retrieve pointer to the hash of the description of this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_type_hash_t *
+gp180_interfaces__action__RunProgram_SendGoal_Event__get_type_hash(
+  const rosidl_message_type_support_t * type_support);
+
+/// Retrieve pointer to the description of this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_runtime_c__type_description__TypeDescription *
+gp180_interfaces__action__RunProgram_SendGoal_Event__get_type_description(
+  const rosidl_message_type_support_t * type_support);
+
+/// Retrieve pointer to the single raw source text that defined this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_runtime_c__type_description__TypeSource *
+gp180_interfaces__action__RunProgram_SendGoal_Event__get_individual_type_description_source(
+  const rosidl_message_type_support_t * type_support);
+
+/// Retrieve pointer to the recursive raw sources that defined the description of this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_runtime_c__type_description__TypeSource__Sequence *
+gp180_interfaces__action__RunProgram_SendGoal_Event__get_type_description_sources(
+  const rosidl_message_type_support_t * type_support);
+
+/// Initialize array of action/RunProgram messages.
+/**
+ * It allocates the memory for the number of elements and calls
+ * gp180_interfaces__action__RunProgram_SendGoal_Event__init()
+ * for each element of the array.
+ * \param[in,out] array The allocated array pointer.
+ * \param[in] size The size / capacity of the array.
+ * \return true if initialization was successful, otherwise false
+ * If the array pointer is valid and the size is zero it is guaranteed
+ # to return true.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_SendGoal_Event__Sequence__init(gp180_interfaces__action__RunProgram_SendGoal_Event__Sequence * array, size_t size);
+
+/// Finalize array of action/RunProgram messages.
+/**
+ * It calls
+ * gp180_interfaces__action__RunProgram_SendGoal_Event__fini()
+ * for each element of the array and frees the memory for the number of
+ * elements.
+ * \param[in,out] array The initialized array pointer.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+void
+gp180_interfaces__action__RunProgram_SendGoal_Event__Sequence__fini(gp180_interfaces__action__RunProgram_SendGoal_Event__Sequence * array);
+
+/// Create array of action/RunProgram messages.
+/**
+ * It allocates the memory for the array and calls
+ * gp180_interfaces__action__RunProgram_SendGoal_Event__Sequence__init().
+ * \param[in] size The size / capacity of the array.
+ * \return The pointer to the initialized array if successful, otherwise NULL
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+gp180_interfaces__action__RunProgram_SendGoal_Event__Sequence *
+gp180_interfaces__action__RunProgram_SendGoal_Event__Sequence__create(size_t size);
+
+/// Destroy array of action/RunProgram messages.
+/**
+ * It calls
+ * gp180_interfaces__action__RunProgram_SendGoal_Event__Sequence__fini()
+ * on the array,
+ * and frees the memory of the array.
+ * \param[in,out] array The initialized array pointer.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+void
+gp180_interfaces__action__RunProgram_SendGoal_Event__Sequence__destroy(gp180_interfaces__action__RunProgram_SendGoal_Event__Sequence * array);
+
+/// Check for action/RunProgram message array equality.
+/**
+ * \param[in] lhs The message array on the left hand size of the equality operator.
+ * \param[in] rhs The message array on the right hand size of the equality operator.
+ * \return true if message arrays are equal in size and content, otherwise false.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_SendGoal_Event__Sequence__are_equal(const gp180_interfaces__action__RunProgram_SendGoal_Event__Sequence * lhs, const gp180_interfaces__action__RunProgram_SendGoal_Event__Sequence * rhs);
+
+/// Copy an array of action/RunProgram messages.
+/**
+ * This functions performs a deep copy, as opposed to the shallow copy that
+ * plain assignment yields.
+ *
+ * \param[in] input The source array pointer.
+ * \param[out] output The target array pointer, which must
+ *   have been initialized before calling this function.
+ * \return true if successful, or false if either pointer
+ *   is null or memory allocation fails.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_SendGoal_Event__Sequence__copy(
+  const gp180_interfaces__action__RunProgram_SendGoal_Event__Sequence * input,
+  gp180_interfaces__action__RunProgram_SendGoal_Event__Sequence * output);
+
+/// Retrieve pointer to the hash of the description of this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_type_hash_t *
+gp180_interfaces__action__RunProgram_GetResult__get_type_hash(
+  const rosidl_service_type_support_t * type_support);
+
+/// Retrieve pointer to the description of this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_runtime_c__type_description__TypeDescription *
+gp180_interfaces__action__RunProgram_GetResult__get_type_description(
+  const rosidl_service_type_support_t * type_support);
+
+/// Retrieve pointer to the single raw source text that defined this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_runtime_c__type_description__TypeSource *
+gp180_interfaces__action__RunProgram_GetResult__get_individual_type_description_source(
+  const rosidl_service_type_support_t * type_support);
+
+/// Retrieve pointer to the recursive raw sources that defined the description of this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_runtime_c__type_description__TypeSource__Sequence *
+gp180_interfaces__action__RunProgram_GetResult__get_type_description_sources(
+  const rosidl_service_type_support_t * type_support);
+
+/// Initialize action/RunProgram message.
+/**
+ * If the init function is called twice for the same message without
+ * calling fini inbetween previously allocated memory will be leaked.
+ * \param[in,out] msg The previously allocated message pointer.
+ * Fields without a default value will not be initialized by this function.
+ * You might want to call memset(msg, 0, sizeof(
+ * gp180_interfaces__action__RunProgram_GetResult_Request
+ * )) before or use
+ * gp180_interfaces__action__RunProgram_GetResult_Request__create()
+ * to allocate and initialize the message.
+ * \return true if initialization was successful, otherwise false
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_GetResult_Request__init(gp180_interfaces__action__RunProgram_GetResult_Request * msg);
+
+/// Finalize action/RunProgram message.
+/**
+ * \param[in,out] msg The allocated message pointer.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+void
+gp180_interfaces__action__RunProgram_GetResult_Request__fini(gp180_interfaces__action__RunProgram_GetResult_Request * msg);
+
+/// Create action/RunProgram message.
+/**
+ * It allocates the memory for the message, sets the memory to zero, and
+ * calls
+ * gp180_interfaces__action__RunProgram_GetResult_Request__init().
+ * \return The pointer to the initialized message if successful,
+ * otherwise NULL
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+gp180_interfaces__action__RunProgram_GetResult_Request *
+gp180_interfaces__action__RunProgram_GetResult_Request__create(void);
+
+/// Destroy action/RunProgram message.
+/**
+ * It calls
+ * gp180_interfaces__action__RunProgram_GetResult_Request__fini()
+ * and frees the memory of the message.
+ * \param[in,out] msg The allocated message pointer.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+void
+gp180_interfaces__action__RunProgram_GetResult_Request__destroy(gp180_interfaces__action__RunProgram_GetResult_Request * msg);
+
+/// Check for action/RunProgram message equality.
+/**
+ * \param[in] lhs The message on the left hand size of the equality operator.
+ * \param[in] rhs The message on the right hand size of the equality operator.
+ * \return true if messages are equal, otherwise false.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_GetResult_Request__are_equal(const gp180_interfaces__action__RunProgram_GetResult_Request * lhs, const gp180_interfaces__action__RunProgram_GetResult_Request * rhs);
+
+/// Copy a action/RunProgram message.
+/**
+ * This functions performs a deep copy, as opposed to the shallow copy that
+ * plain assignment yields.
+ *
+ * \param[in] input The source message pointer.
+ * \param[out] output The target message pointer, which must
+ *   have been initialized before calling this function.
+ * \return true if successful, or false if either pointer is null
+ *   or memory allocation fails.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_GetResult_Request__copy(
+  const gp180_interfaces__action__RunProgram_GetResult_Request * input,
+  gp180_interfaces__action__RunProgram_GetResult_Request * output);
+
+/// Retrieve pointer to the hash of the description of this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_type_hash_t *
+gp180_interfaces__action__RunProgram_GetResult_Request__get_type_hash(
+  const rosidl_message_type_support_t * type_support);
+
+/// Retrieve pointer to the description of this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_runtime_c__type_description__TypeDescription *
+gp180_interfaces__action__RunProgram_GetResult_Request__get_type_description(
+  const rosidl_message_type_support_t * type_support);
+
+/// Retrieve pointer to the single raw source text that defined this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_runtime_c__type_description__TypeSource *
+gp180_interfaces__action__RunProgram_GetResult_Request__get_individual_type_description_source(
+  const rosidl_message_type_support_t * type_support);
+
+/// Retrieve pointer to the recursive raw sources that defined the description of this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_runtime_c__type_description__TypeSource__Sequence *
+gp180_interfaces__action__RunProgram_GetResult_Request__get_type_description_sources(
+  const rosidl_message_type_support_t * type_support);
+
+/// Initialize array of action/RunProgram messages.
+/**
+ * It allocates the memory for the number of elements and calls
+ * gp180_interfaces__action__RunProgram_GetResult_Request__init()
+ * for each element of the array.
+ * \param[in,out] array The allocated array pointer.
+ * \param[in] size The size / capacity of the array.
+ * \return true if initialization was successful, otherwise false
+ * If the array pointer is valid and the size is zero it is guaranteed
+ # to return true.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_GetResult_Request__Sequence__init(gp180_interfaces__action__RunProgram_GetResult_Request__Sequence * array, size_t size);
+
+/// Finalize array of action/RunProgram messages.
+/**
+ * It calls
+ * gp180_interfaces__action__RunProgram_GetResult_Request__fini()
+ * for each element of the array and frees the memory for the number of
+ * elements.
+ * \param[in,out] array The initialized array pointer.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+void
+gp180_interfaces__action__RunProgram_GetResult_Request__Sequence__fini(gp180_interfaces__action__RunProgram_GetResult_Request__Sequence * array);
+
+/// Create array of action/RunProgram messages.
+/**
+ * It allocates the memory for the array and calls
+ * gp180_interfaces__action__RunProgram_GetResult_Request__Sequence__init().
+ * \param[in] size The size / capacity of the array.
+ * \return The pointer to the initialized array if successful, otherwise NULL
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+gp180_interfaces__action__RunProgram_GetResult_Request__Sequence *
+gp180_interfaces__action__RunProgram_GetResult_Request__Sequence__create(size_t size);
+
+/// Destroy array of action/RunProgram messages.
+/**
+ * It calls
+ * gp180_interfaces__action__RunProgram_GetResult_Request__Sequence__fini()
+ * on the array,
+ * and frees the memory of the array.
+ * \param[in,out] array The initialized array pointer.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+void
+gp180_interfaces__action__RunProgram_GetResult_Request__Sequence__destroy(gp180_interfaces__action__RunProgram_GetResult_Request__Sequence * array);
+
+/// Check for action/RunProgram message array equality.
+/**
+ * \param[in] lhs The message array on the left hand size of the equality operator.
+ * \param[in] rhs The message array on the right hand size of the equality operator.
+ * \return true if message arrays are equal in size and content, otherwise false.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_GetResult_Request__Sequence__are_equal(const gp180_interfaces__action__RunProgram_GetResult_Request__Sequence * lhs, const gp180_interfaces__action__RunProgram_GetResult_Request__Sequence * rhs);
+
+/// Copy an array of action/RunProgram messages.
+/**
+ * This functions performs a deep copy, as opposed to the shallow copy that
+ * plain assignment yields.
+ *
+ * \param[in] input The source array pointer.
+ * \param[out] output The target array pointer, which must
+ *   have been initialized before calling this function.
+ * \return true if successful, or false if either pointer
+ *   is null or memory allocation fails.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_GetResult_Request__Sequence__copy(
+  const gp180_interfaces__action__RunProgram_GetResult_Request__Sequence * input,
+  gp180_interfaces__action__RunProgram_GetResult_Request__Sequence * output);
+
+/// Initialize action/RunProgram message.
+/**
+ * If the init function is called twice for the same message without
+ * calling fini inbetween previously allocated memory will be leaked.
+ * \param[in,out] msg The previously allocated message pointer.
+ * Fields without a default value will not be initialized by this function.
+ * You might want to call memset(msg, 0, sizeof(
+ * gp180_interfaces__action__RunProgram_GetResult_Response
+ * )) before or use
+ * gp180_interfaces__action__RunProgram_GetResult_Response__create()
+ * to allocate and initialize the message.
+ * \return true if initialization was successful, otherwise false
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_GetResult_Response__init(gp180_interfaces__action__RunProgram_GetResult_Response * msg);
+
+/// Finalize action/RunProgram message.
+/**
+ * \param[in,out] msg The allocated message pointer.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+void
+gp180_interfaces__action__RunProgram_GetResult_Response__fini(gp180_interfaces__action__RunProgram_GetResult_Response * msg);
+
+/// Create action/RunProgram message.
+/**
+ * It allocates the memory for the message, sets the memory to zero, and
+ * calls
+ * gp180_interfaces__action__RunProgram_GetResult_Response__init().
+ * \return The pointer to the initialized message if successful,
+ * otherwise NULL
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+gp180_interfaces__action__RunProgram_GetResult_Response *
+gp180_interfaces__action__RunProgram_GetResult_Response__create(void);
+
+/// Destroy action/RunProgram message.
+/**
+ * It calls
+ * gp180_interfaces__action__RunProgram_GetResult_Response__fini()
+ * and frees the memory of the message.
+ * \param[in,out] msg The allocated message pointer.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+void
+gp180_interfaces__action__RunProgram_GetResult_Response__destroy(gp180_interfaces__action__RunProgram_GetResult_Response * msg);
+
+/// Check for action/RunProgram message equality.
+/**
+ * \param[in] lhs The message on the left hand size of the equality operator.
+ * \param[in] rhs The message on the right hand size of the equality operator.
+ * \return true if messages are equal, otherwise false.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_GetResult_Response__are_equal(const gp180_interfaces__action__RunProgram_GetResult_Response * lhs, const gp180_interfaces__action__RunProgram_GetResult_Response * rhs);
+
+/// Copy a action/RunProgram message.
+/**
+ * This functions performs a deep copy, as opposed to the shallow copy that
+ * plain assignment yields.
+ *
+ * \param[in] input The source message pointer.
+ * \param[out] output The target message pointer, which must
+ *   have been initialized before calling this function.
+ * \return true if successful, or false if either pointer is null
+ *   or memory allocation fails.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_GetResult_Response__copy(
+  const gp180_interfaces__action__RunProgram_GetResult_Response * input,
+  gp180_interfaces__action__RunProgram_GetResult_Response * output);
+
+/// Retrieve pointer to the hash of the description of this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_type_hash_t *
+gp180_interfaces__action__RunProgram_GetResult_Response__get_type_hash(
+  const rosidl_message_type_support_t * type_support);
+
+/// Retrieve pointer to the description of this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_runtime_c__type_description__TypeDescription *
+gp180_interfaces__action__RunProgram_GetResult_Response__get_type_description(
+  const rosidl_message_type_support_t * type_support);
+
+/// Retrieve pointer to the single raw source text that defined this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_runtime_c__type_description__TypeSource *
+gp180_interfaces__action__RunProgram_GetResult_Response__get_individual_type_description_source(
+  const rosidl_message_type_support_t * type_support);
+
+/// Retrieve pointer to the recursive raw sources that defined the description of this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_runtime_c__type_description__TypeSource__Sequence *
+gp180_interfaces__action__RunProgram_GetResult_Response__get_type_description_sources(
+  const rosidl_message_type_support_t * type_support);
+
+/// Initialize array of action/RunProgram messages.
+/**
+ * It allocates the memory for the number of elements and calls
+ * gp180_interfaces__action__RunProgram_GetResult_Response__init()
+ * for each element of the array.
+ * \param[in,out] array The allocated array pointer.
+ * \param[in] size The size / capacity of the array.
+ * \return true if initialization was successful, otherwise false
+ * If the array pointer is valid and the size is zero it is guaranteed
+ # to return true.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_GetResult_Response__Sequence__init(gp180_interfaces__action__RunProgram_GetResult_Response__Sequence * array, size_t size);
+
+/// Finalize array of action/RunProgram messages.
+/**
+ * It calls
+ * gp180_interfaces__action__RunProgram_GetResult_Response__fini()
+ * for each element of the array and frees the memory for the number of
+ * elements.
+ * \param[in,out] array The initialized array pointer.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+void
+gp180_interfaces__action__RunProgram_GetResult_Response__Sequence__fini(gp180_interfaces__action__RunProgram_GetResult_Response__Sequence * array);
+
+/// Create array of action/RunProgram messages.
+/**
+ * It allocates the memory for the array and calls
+ * gp180_interfaces__action__RunProgram_GetResult_Response__Sequence__init().
+ * \param[in] size The size / capacity of the array.
+ * \return The pointer to the initialized array if successful, otherwise NULL
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+gp180_interfaces__action__RunProgram_GetResult_Response__Sequence *
+gp180_interfaces__action__RunProgram_GetResult_Response__Sequence__create(size_t size);
+
+/// Destroy array of action/RunProgram messages.
+/**
+ * It calls
+ * gp180_interfaces__action__RunProgram_GetResult_Response__Sequence__fini()
+ * on the array,
+ * and frees the memory of the array.
+ * \param[in,out] array The initialized array pointer.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+void
+gp180_interfaces__action__RunProgram_GetResult_Response__Sequence__destroy(gp180_interfaces__action__RunProgram_GetResult_Response__Sequence * array);
+
+/// Check for action/RunProgram message array equality.
+/**
+ * \param[in] lhs The message array on the left hand size of the equality operator.
+ * \param[in] rhs The message array on the right hand size of the equality operator.
+ * \return true if message arrays are equal in size and content, otherwise false.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_GetResult_Response__Sequence__are_equal(const gp180_interfaces__action__RunProgram_GetResult_Response__Sequence * lhs, const gp180_interfaces__action__RunProgram_GetResult_Response__Sequence * rhs);
+
+/// Copy an array of action/RunProgram messages.
+/**
+ * This functions performs a deep copy, as opposed to the shallow copy that
+ * plain assignment yields.
+ *
+ * \param[in] input The source array pointer.
+ * \param[out] output The target array pointer, which must
+ *   have been initialized before calling this function.
+ * \return true if successful, or false if either pointer
+ *   is null or memory allocation fails.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_GetResult_Response__Sequence__copy(
+  const gp180_interfaces__action__RunProgram_GetResult_Response__Sequence * input,
+  gp180_interfaces__action__RunProgram_GetResult_Response__Sequence * output);
+
+/// Initialize action/RunProgram message.
+/**
+ * If the init function is called twice for the same message without
+ * calling fini inbetween previously allocated memory will be leaked.
+ * \param[in,out] msg The previously allocated message pointer.
+ * Fields without a default value will not be initialized by this function.
+ * You might want to call memset(msg, 0, sizeof(
+ * gp180_interfaces__action__RunProgram_GetResult_Event
+ * )) before or use
+ * gp180_interfaces__action__RunProgram_GetResult_Event__create()
+ * to allocate and initialize the message.
+ * \return true if initialization was successful, otherwise false
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_GetResult_Event__init(gp180_interfaces__action__RunProgram_GetResult_Event * msg);
+
+/// Finalize action/RunProgram message.
+/**
+ * \param[in,out] msg The allocated message pointer.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+void
+gp180_interfaces__action__RunProgram_GetResult_Event__fini(gp180_interfaces__action__RunProgram_GetResult_Event * msg);
+
+/// Create action/RunProgram message.
+/**
+ * It allocates the memory for the message, sets the memory to zero, and
+ * calls
+ * gp180_interfaces__action__RunProgram_GetResult_Event__init().
+ * \return The pointer to the initialized message if successful,
+ * otherwise NULL
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+gp180_interfaces__action__RunProgram_GetResult_Event *
+gp180_interfaces__action__RunProgram_GetResult_Event__create(void);
+
+/// Destroy action/RunProgram message.
+/**
+ * It calls
+ * gp180_interfaces__action__RunProgram_GetResult_Event__fini()
+ * and frees the memory of the message.
+ * \param[in,out] msg The allocated message pointer.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+void
+gp180_interfaces__action__RunProgram_GetResult_Event__destroy(gp180_interfaces__action__RunProgram_GetResult_Event * msg);
+
+/// Check for action/RunProgram message equality.
+/**
+ * \param[in] lhs The message on the left hand size of the equality operator.
+ * \param[in] rhs The message on the right hand size of the equality operator.
+ * \return true if messages are equal, otherwise false.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_GetResult_Event__are_equal(const gp180_interfaces__action__RunProgram_GetResult_Event * lhs, const gp180_interfaces__action__RunProgram_GetResult_Event * rhs);
+
+/// Copy a action/RunProgram message.
+/**
+ * This functions performs a deep copy, as opposed to the shallow copy that
+ * plain assignment yields.
+ *
+ * \param[in] input The source message pointer.
+ * \param[out] output The target message pointer, which must
+ *   have been initialized before calling this function.
+ * \return true if successful, or false if either pointer is null
+ *   or memory allocation fails.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_GetResult_Event__copy(
+  const gp180_interfaces__action__RunProgram_GetResult_Event * input,
+  gp180_interfaces__action__RunProgram_GetResult_Event * output);
+
+/// Retrieve pointer to the hash of the description of this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_type_hash_t *
+gp180_interfaces__action__RunProgram_GetResult_Event__get_type_hash(
+  const rosidl_message_type_support_t * type_support);
+
+/// Retrieve pointer to the description of this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_runtime_c__type_description__TypeDescription *
+gp180_interfaces__action__RunProgram_GetResult_Event__get_type_description(
+  const rosidl_message_type_support_t * type_support);
+
+/// Retrieve pointer to the single raw source text that defined this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_runtime_c__type_description__TypeSource *
+gp180_interfaces__action__RunProgram_GetResult_Event__get_individual_type_description_source(
+  const rosidl_message_type_support_t * type_support);
+
+/// Retrieve pointer to the recursive raw sources that defined the description of this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_runtime_c__type_description__TypeSource__Sequence *
+gp180_interfaces__action__RunProgram_GetResult_Event__get_type_description_sources(
+  const rosidl_message_type_support_t * type_support);
+
+/// Initialize array of action/RunProgram messages.
+/**
+ * It allocates the memory for the number of elements and calls
+ * gp180_interfaces__action__RunProgram_GetResult_Event__init()
+ * for each element of the array.
+ * \param[in,out] array The allocated array pointer.
+ * \param[in] size The size / capacity of the array.
+ * \return true if initialization was successful, otherwise false
+ * If the array pointer is valid and the size is zero it is guaranteed
+ # to return true.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_GetResult_Event__Sequence__init(gp180_interfaces__action__RunProgram_GetResult_Event__Sequence * array, size_t size);
+
+/// Finalize array of action/RunProgram messages.
+/**
+ * It calls
+ * gp180_interfaces__action__RunProgram_GetResult_Event__fini()
+ * for each element of the array and frees the memory for the number of
+ * elements.
+ * \param[in,out] array The initialized array pointer.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+void
+gp180_interfaces__action__RunProgram_GetResult_Event__Sequence__fini(gp180_interfaces__action__RunProgram_GetResult_Event__Sequence * array);
+
+/// Create array of action/RunProgram messages.
+/**
+ * It allocates the memory for the array and calls
+ * gp180_interfaces__action__RunProgram_GetResult_Event__Sequence__init().
+ * \param[in] size The size / capacity of the array.
+ * \return The pointer to the initialized array if successful, otherwise NULL
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+gp180_interfaces__action__RunProgram_GetResult_Event__Sequence *
+gp180_interfaces__action__RunProgram_GetResult_Event__Sequence__create(size_t size);
+
+/// Destroy array of action/RunProgram messages.
+/**
+ * It calls
+ * gp180_interfaces__action__RunProgram_GetResult_Event__Sequence__fini()
+ * on the array,
+ * and frees the memory of the array.
+ * \param[in,out] array The initialized array pointer.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+void
+gp180_interfaces__action__RunProgram_GetResult_Event__Sequence__destroy(gp180_interfaces__action__RunProgram_GetResult_Event__Sequence * array);
+
+/// Check for action/RunProgram message array equality.
+/**
+ * \param[in] lhs The message array on the left hand size of the equality operator.
+ * \param[in] rhs The message array on the right hand size of the equality operator.
+ * \return true if message arrays are equal in size and content, otherwise false.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_GetResult_Event__Sequence__are_equal(const gp180_interfaces__action__RunProgram_GetResult_Event__Sequence * lhs, const gp180_interfaces__action__RunProgram_GetResult_Event__Sequence * rhs);
+
+/// Copy an array of action/RunProgram messages.
+/**
+ * This functions performs a deep copy, as opposed to the shallow copy that
+ * plain assignment yields.
+ *
+ * \param[in] input The source array pointer.
+ * \param[out] output The target array pointer, which must
+ *   have been initialized before calling this function.
+ * \return true if successful, or false if either pointer
+ *   is null or memory allocation fails.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_GetResult_Event__Sequence__copy(
+  const gp180_interfaces__action__RunProgram_GetResult_Event__Sequence * input,
+  gp180_interfaces__action__RunProgram_GetResult_Event__Sequence * output);
+
+/// Initialize action/RunProgram message.
+/**
+ * If the init function is called twice for the same message without
+ * calling fini inbetween previously allocated memory will be leaked.
+ * \param[in,out] msg The previously allocated message pointer.
+ * Fields without a default value will not be initialized by this function.
+ * You might want to call memset(msg, 0, sizeof(
+ * gp180_interfaces__action__RunProgram_FeedbackMessage
+ * )) before or use
+ * gp180_interfaces__action__RunProgram_FeedbackMessage__create()
+ * to allocate and initialize the message.
+ * \return true if initialization was successful, otherwise false
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_FeedbackMessage__init(gp180_interfaces__action__RunProgram_FeedbackMessage * msg);
+
+/// Finalize action/RunProgram message.
+/**
+ * \param[in,out] msg The allocated message pointer.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+void
+gp180_interfaces__action__RunProgram_FeedbackMessage__fini(gp180_interfaces__action__RunProgram_FeedbackMessage * msg);
+
+/// Create action/RunProgram message.
+/**
+ * It allocates the memory for the message, sets the memory to zero, and
+ * calls
+ * gp180_interfaces__action__RunProgram_FeedbackMessage__init().
+ * \return The pointer to the initialized message if successful,
+ * otherwise NULL
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+gp180_interfaces__action__RunProgram_FeedbackMessage *
+gp180_interfaces__action__RunProgram_FeedbackMessage__create(void);
+
+/// Destroy action/RunProgram message.
+/**
+ * It calls
+ * gp180_interfaces__action__RunProgram_FeedbackMessage__fini()
+ * and frees the memory of the message.
+ * \param[in,out] msg The allocated message pointer.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+void
+gp180_interfaces__action__RunProgram_FeedbackMessage__destroy(gp180_interfaces__action__RunProgram_FeedbackMessage * msg);
+
+/// Check for action/RunProgram message equality.
+/**
+ * \param[in] lhs The message on the left hand size of the equality operator.
+ * \param[in] rhs The message on the right hand size of the equality operator.
+ * \return true if messages are equal, otherwise false.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_FeedbackMessage__are_equal(const gp180_interfaces__action__RunProgram_FeedbackMessage * lhs, const gp180_interfaces__action__RunProgram_FeedbackMessage * rhs);
+
+/// Copy a action/RunProgram message.
+/**
+ * This functions performs a deep copy, as opposed to the shallow copy that
+ * plain assignment yields.
+ *
+ * \param[in] input The source message pointer.
+ * \param[out] output The target message pointer, which must
+ *   have been initialized before calling this function.
+ * \return true if successful, or false if either pointer is null
+ *   or memory allocation fails.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_FeedbackMessage__copy(
+  const gp180_interfaces__action__RunProgram_FeedbackMessage * input,
+  gp180_interfaces__action__RunProgram_FeedbackMessage * output);
+
+/// Retrieve pointer to the hash of the description of this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_type_hash_t *
+gp180_interfaces__action__RunProgram_FeedbackMessage__get_type_hash(
+  const rosidl_message_type_support_t * type_support);
+
+/// Retrieve pointer to the description of this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_runtime_c__type_description__TypeDescription *
+gp180_interfaces__action__RunProgram_FeedbackMessage__get_type_description(
+  const rosidl_message_type_support_t * type_support);
+
+/// Retrieve pointer to the single raw source text that defined this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_runtime_c__type_description__TypeSource *
+gp180_interfaces__action__RunProgram_FeedbackMessage__get_individual_type_description_source(
+  const rosidl_message_type_support_t * type_support);
+
+/// Retrieve pointer to the recursive raw sources that defined the description of this type.
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+const rosidl_runtime_c__type_description__TypeSource__Sequence *
+gp180_interfaces__action__RunProgram_FeedbackMessage__get_type_description_sources(
+  const rosidl_message_type_support_t * type_support);
+
+/// Initialize array of action/RunProgram messages.
+/**
+ * It allocates the memory for the number of elements and calls
+ * gp180_interfaces__action__RunProgram_FeedbackMessage__init()
+ * for each element of the array.
+ * \param[in,out] array The allocated array pointer.
+ * \param[in] size The size / capacity of the array.
+ * \return true if initialization was successful, otherwise false
+ * If the array pointer is valid and the size is zero it is guaranteed
+ # to return true.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_FeedbackMessage__Sequence__init(gp180_interfaces__action__RunProgram_FeedbackMessage__Sequence * array, size_t size);
+
+/// Finalize array of action/RunProgram messages.
+/**
+ * It calls
+ * gp180_interfaces__action__RunProgram_FeedbackMessage__fini()
+ * for each element of the array and frees the memory for the number of
+ * elements.
+ * \param[in,out] array The initialized array pointer.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+void
+gp180_interfaces__action__RunProgram_FeedbackMessage__Sequence__fini(gp180_interfaces__action__RunProgram_FeedbackMessage__Sequence * array);
+
+/// Create array of action/RunProgram messages.
+/**
+ * It allocates the memory for the array and calls
+ * gp180_interfaces__action__RunProgram_FeedbackMessage__Sequence__init().
+ * \param[in] size The size / capacity of the array.
+ * \return The pointer to the initialized array if successful, otherwise NULL
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+gp180_interfaces__action__RunProgram_FeedbackMessage__Sequence *
+gp180_interfaces__action__RunProgram_FeedbackMessage__Sequence__create(size_t size);
+
+/// Destroy array of action/RunProgram messages.
+/**
+ * It calls
+ * gp180_interfaces__action__RunProgram_FeedbackMessage__Sequence__fini()
+ * on the array,
+ * and frees the memory of the array.
+ * \param[in,out] array The initialized array pointer.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+void
+gp180_interfaces__action__RunProgram_FeedbackMessage__Sequence__destroy(gp180_interfaces__action__RunProgram_FeedbackMessage__Sequence * array);
+
+/// Check for action/RunProgram message array equality.
+/**
+ * \param[in] lhs The message array on the left hand size of the equality operator.
+ * \param[in] rhs The message array on the right hand size of the equality operator.
+ * \return true if message arrays are equal in size and content, otherwise false.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_FeedbackMessage__Sequence__are_equal(const gp180_interfaces__action__RunProgram_FeedbackMessage__Sequence * lhs, const gp180_interfaces__action__RunProgram_FeedbackMessage__Sequence * rhs);
+
+/// Copy an array of action/RunProgram messages.
+/**
+ * This functions performs a deep copy, as opposed to the shallow copy that
+ * plain assignment yields.
+ *
+ * \param[in] input The source array pointer.
+ * \param[out] output The target array pointer, which must
+ *   have been initialized before calling this function.
+ * \return true if successful, or false if either pointer
+ *   is null or memory allocation fails.
+ */
+ROSIDL_GENERATOR_C_PUBLIC_gp180_interfaces
+bool
+gp180_interfaces__action__RunProgram_FeedbackMessage__Sequence__copy(
+  const gp180_interfaces__action__RunProgram_FeedbackMessage__Sequence * input,
+  gp180_interfaces__action__RunProgram_FeedbackMessage__Sequence * output);
+
+#ifdef __cplusplus
+}
+#endif
+
+#endif  // GP180_INTERFACES__ACTION__DETAIL__RUN_PROGRAM__FUNCTIONS_H_

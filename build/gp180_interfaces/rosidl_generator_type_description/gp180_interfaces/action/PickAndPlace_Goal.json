@@ -1,0 +1,26 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "gp180_interfaces/action/PickAndPlace_Goal",
+      "fields": [
+        {
+          "name": "parts",
+          "type": {
+            "type_id": 7,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": "1"
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "gp180_interfaces/action/PickAndPlace_Goal",
+      "hash_string": "RIHS01_f698bfab74ffc437054edd567355c74c62a0c3396d979f5707a3dfc6b05e0e53"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+source;share/gp180_bringup/environment/ament_prefix_path.sh
+source;share/gp180_bringup/environment/path.sh

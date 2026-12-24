@@ -1,0 +1,1 @@
+/home/hasan/lab_ws/lab1/lab1_ws/build/gp180_interfaces/rosidl_generator_rs/gp180_interfaces/rust/src/action.rs
