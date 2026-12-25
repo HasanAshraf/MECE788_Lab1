@@ -1,0 +1,16 @@
+# The demo cell's robot program. Joint angles are in DEGREES,
+# 6 per pose: joint_1_s, joint_2_l, joint_3_u, joint_4_r, joint_5_b, joint_6_t
+cell_controller:
+  ros__parameters:
+    velocity_scaling: 0.3
+    dwell: 0.5
+    pose_names: [home, approach_left, pick_left, approach_right, place_right]
+    pose_values: [  0.0,  0.0,  0.0, 0.0, -90.0,   0.0,
+                   20.0, 10.0, -5.0, 0.0, -75.0,  20.0,
+                   20.0, 20.0, -5.0, 0.0, -70.0,  20.0,
+                  -20.0, 10.0, -5.0, 0.0, -75.0, -20.0,
+                  -20.0, 20.0, -5.0, 0.0, -70.0, -20.0]
+
+tcp_monitor:
+  ros__parameters:
+    rate_hz: 20.0
