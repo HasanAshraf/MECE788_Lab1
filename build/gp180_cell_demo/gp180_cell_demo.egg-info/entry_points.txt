@@ -1,3 +1,0 @@
-[console_scripts]
-cell_controller = gp180_cell_demo.cell_controller:main
-tcp_monitor = gp180_cell_demo.tcp_monitor:main

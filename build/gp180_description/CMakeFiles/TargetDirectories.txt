@@ -1,9 +1,0 @@
-/home/hasan/lab_ws/lab1/lab1_ws/build/gp180_description/CMakeFiles/uninstall.dir
-/home/hasan/lab_ws/lab1/lab1_ws/build/gp180_description/CMakeFiles/gp180_description_uninstall.dir
-/home/hasan/lab_ws/lab1/lab1_ws/build/gp180_description/CMakeFiles/test.dir
-/home/hasan/lab_ws/lab1/lab1_ws/build/gp180_description/CMakeFiles/edit_cache.dir
-/home/hasan/lab_ws/lab1/lab1_ws/build/gp180_description/CMakeFiles/rebuild_cache.dir
-/home/hasan/lab_ws/lab1/lab1_ws/build/gp180_description/CMakeFiles/list_install_components.dir
-/home/hasan/lab_ws/lab1/lab1_ws/build/gp180_description/CMakeFiles/install.dir
-/home/hasan/lab_ws/lab1/lab1_ws/build/gp180_description/CMakeFiles/install/local.dir
-/home/hasan/lab_ws/lab1/lab1_ws/build/gp180_description/CMakeFiles/install/strip.dir

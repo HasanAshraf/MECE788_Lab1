@@ -1,1 +1,0 @@
-/home/hasan/lab_ws/lab1/lab1_ws/build/gp180_interfaces/rosidl_typesupport_introspection_c/gp180_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h

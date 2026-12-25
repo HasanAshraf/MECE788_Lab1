@@ -1,1 +1,0 @@
-/home/hasan/lab_ws/lab1/lab1_ws/src/gp180_bringup/launch/moveit.launch.py

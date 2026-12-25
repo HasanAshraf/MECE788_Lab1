@@ -1,9 +1,0 @@
-/home/hasan/lab_ws/lab1/lab1_ws/build/gp180_bringup/CMakeFiles/uninstall.dir
-/home/hasan/lab_ws/lab1/lab1_ws/build/gp180_bringup/CMakeFiles/gp180_bringup_uninstall.dir
-/home/hasan/lab_ws/lab1/lab1_ws/build/gp180_bringup/CMakeFiles/test.dir
-/home/hasan/lab_ws/lab1/lab1_ws/build/gp180_bringup/CMakeFiles/edit_cache.dir
-/home/hasan/lab_ws/lab1/lab1_ws/build/gp180_bringup/CMakeFiles/rebuild_cache.dir
-/home/hasan/lab_ws/lab1/lab1_ws/build/gp180_bringup/CMakeFiles/list_install_components.dir
-/home/hasan/lab_ws/lab1/lab1_ws/build/gp180_bringup/CMakeFiles/install.dir
-/home/hasan/lab_ws/lab1/lab1_ws/build/gp180_bringup/CMakeFiles/install/local.dir
-/home/hasan/lab_ws/lab1/lab1_ws/build/gp180_bringup/CMakeFiles/install/strip.dir

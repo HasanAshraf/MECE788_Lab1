@@ -1,9 +1,0 @@
-/home/hasan/lab_ws/lab1/lab1_ws/build/gp180_moveit_config/CMakeFiles/uninstall.dir
-/home/hasan/lab_ws/lab1/lab1_ws/build/gp180_moveit_config/CMakeFiles/gp180_moveit_config_uninstall.dir
-/home/hasan/lab_ws/lab1/lab1_ws/build/gp180_moveit_config/CMakeFiles/test.dir
-/home/hasan/lab_ws/lab1/lab1_ws/build/gp180_moveit_config/CMakeFiles/edit_cache.dir
-/home/hasan/lab_ws/lab1/lab1_ws/build/gp180_moveit_config/CMakeFiles/rebuild_cache.dir
-/home/hasan/lab_ws/lab1/lab1_ws/build/gp180_moveit_config/CMakeFiles/list_install_components.dir
-/home/hasan/lab_ws/lab1/lab1_ws/build/gp180_moveit_config/CMakeFiles/install.dir
-/home/hasan/lab_ws/lab1/lab1_ws/build/gp180_moveit_config/CMakeFiles/install/local.dir
-/home/hasan/lab_ws/lab1/lab1_ws/build/gp180_moveit_config/CMakeFiles/install/strip.dir

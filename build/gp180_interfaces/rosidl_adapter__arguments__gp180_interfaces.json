@@ -1,7 +1,0 @@
-{
-  "package_name": "gp180_interfaces",
-  "non_idl_tuples": [
-    "/home/hasan/lab_ws/lab1/lab1_ws/src/gp180_interfaces:action/RunProgram.action",
-    "/home/hasan/lab_ws/lab1/lab1_ws/src/gp180_interfaces:action/PickAndPlace.action"
-  ]
-}
